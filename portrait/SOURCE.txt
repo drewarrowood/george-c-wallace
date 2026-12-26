@@ -1,0 +1,7 @@
+Persona: George C. Wallace
+Primary portrait: portrait/avatar.jpg
+Format: Static JPEG (jpg)
+Animated: false
+Bytes: 72648
+SHA-256: d7420e255f11921623924be457ad27d96385c4a849b9579b8f2e09832b8cb89f
+Provenance: Exported persona portrait synced via Thoth deck Librarian protocol.

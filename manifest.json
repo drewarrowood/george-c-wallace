@@ -1,0 +1,32 @@
+{
+  "schema": "thoth-bot-repo/1",
+  "persona_slug": "george-c-wallace",
+  "slug": "george-c-wallace",
+  "short_slug": "wallace",
+  "bot_name": "George C. Wallace",
+  "thoth_card": "7 of Disks · Failure",
+  "slot": "70",
+  "librarian_rank": 48,
+  "repo": "drewarrowood/george-c-wallace",
+  "generated_at": "2026-12-26T09:27:16Z",
+  "portrait": {
+    "path": "portrait/avatar.jpg",
+    "format": "jpg",
+    "animated": false,
+    "bytes": 72648,
+    "sha256": "d7420e255f11921623924be457ad27d96385c4a849b9579b8f2e09832b8cb89f",
+    "source_note": "portrait/SOURCE.txt"
+  },
+  "writings_index": "WRITINGS.md",
+  "library_index": "library/INDEX.json",
+  "source_intake_dir": "source-intake/",
+  "files": {
+    "README.md": "9589f0dc4caa104574956ba9bcf02e147f9504680b51860cb4506e8a7067725d",
+    "WRITINGS.md": "efc30e0361601473db3c6442a554ce86f0f776b9c9a70dec25f8a8861afb875f",
+    "library/INDEX.json": "383dcf1702b575525e72a349bbdfeb43fee8cdd56a45aa906d756c99be7f2b98",
+    "portrait/SOURCE.txt": "16f9188f6857185981cea66d7c91a4fd1d3bdda19180cf63374248c3cde43caa",
+    "portrait/avatar.jpg": "d7420e255f11921623924be457ad27d96385c4a849b9579b8f2e09832b8cb89f",
+    "source-intake/.gitkeep": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source-intake/README.md": "8a817020dcc21942aaa9d44b5170959582031440d40c1eb6b94202db1d90d9b8"
+  }
+}
